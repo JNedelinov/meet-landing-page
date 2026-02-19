@@ -1,21 +1,20 @@
 # Frontend Mentor - Meet landing page solution
 
-This is a solution to the [Meet landing page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/meet-landing-page-rbTDS6OUR). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [Meet landing page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/meet-landing-page-rbTDS6OUR).
 
 ## Table of contents
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
+- [Frontend Mentor - Meet landing page solution](#frontend-mentor---meet-landing-page-solution)
+  - [Table of contents](#table-of-contents)
+  - [Overview](#overview)
+    - [The challenge](#the-challenge)
+    - [Screenshot](#screenshot)
+    - [Links](#links)
+  - [My process](#my-process)
+    - [Built with](#built-with)
+    - [What I learned](#what-i-learned)
+    - [Useful resources](#useful-resources)
+  - [Author](#author)
 
 **Note: Delete this note and update the table of contents based on what sections you keep.**
 
@@ -30,93 +29,85 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
+| Mobile         | Tablet          | Desktop        | Desktop 2
+| :------------- | :-------------- | :------------- | :------------- |
+| <img src="./screenshots/mobile.png" /> | <img src="./screenshots/tablet.png"  /> | <img src="./screenshots/desktop.png" /> | <img src="./screenshots/desktop-2.png" /> |
 
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [here](https://github.com/JNedelinov/meet-landing-page)
+- Live Site URL: [here](https://jnedelinov-meet.netlify.app/)
 
 ## My process
 
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom properties
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+In this project, I learned how to intentionally allow an image to overflow its parent container to achieve a specific "bleeding" design effect. By setting a fixed height on the .img-cont while allowing the image's intrinsic aspect ratio to dictate the width, the image naturally expands beyond the container's horizontal bounds.
 
-To see how you can add code snippets, see below:
+Key Techniques used:
+
+overflow: hidden on the header: This ensures that even though the image is "larger" than its immediate container, it doesn't create a horizontal scrollbar for the whole page. It clips the image at the edge of the layout.
+
+flex-direction: column & align-items: center: These properties kept the overflowing image centered, so the "overflow" happened equally on both the left and right sides.
+
+Aspect Ratio Preservation: By only restricting the max-height: 100%, I allowed the browser to calculate the width automatically, which is what creates that intentional "cropped" look from the design.
 
 ```html
-<h1>Some HTML code I'm proud of</h1>
+<header>
+  <div class="img-cont tablet mobile">...</div>
+
+  <div class="img-cont left dsktp">...</div>
+
+  <div class="hero">...</div>
+
+  <div class="img-cont right dsktp">...</div>
+</header>
 ```
 ```css
-.proud-of-this-css {
-  color: papayawhip;
+header {
+  padding: 4rem 2rem 2rem 2rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2.5rem;
+
+  text-align: center;
+
+  overflow: hidden;
+}
+
+header .img-cont {
+  height: 10rem;
+}
+
+header .img-cont img {
+  max-height: 100%;
+}
+
+header .dsktp {
+  display: none;
 }
 ```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
-
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
-
-**Note: Delete this note and the content within this section and replace with your own learnings.**
-
-### Continued development
-
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
-
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
-
-### AI Collaboration
-
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+* MDN
+* Kevin Powell's videos and other YouTubers
+* CSS-Tricks
+* etc.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+- GitHub - [@JNedelinov](https://github.com/JNedelinov)
+- Frontend Mentor - [@JNedelinov](https://www.frontendmentor.io/profile/JNedelinov)
+- LinkedIn - [@Zhulien Zhivkov](https://www.linkedin.com/in/zhulien-zhivkov-493889119/)

@@ -89,20 +89,20 @@ header {
   overflow: hidden;
 }
 
-header .hero {
-  max-width: 28rem;
-}
-
-.hero-img-container {
+header .img-cont {
   height: 10rem;
 }
 
-.hero-img-container img {
+header .img-cont img {
   max-height: 100%;
 }
 
-img.desktop {
+header .dsktp {
   display: none;
+}
+
+header .hero {
+  max-width: 28rem;
 }
 
 .hero {
@@ -326,8 +326,8 @@ footer .content .btn.dwn span {
     font-size: 1rem;
   }
 
-  .hero-img-container {
-    height: 19rem;
+  header .img-cont {
+    height: 100%;
   }
 
   .img-grid {
@@ -368,25 +368,38 @@ footer .content .btn.dwn span {
     display: none;
   }
 
-  .desktop {
-    display: block;
+  header {
+    padding: 4rem 5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    justify-items: center;
+    gap: 2.5rem;
   }
 
-  header {
+  header .img-cont.left,
+  header .img-cont.right {
+    display: block;
     position: relative;
   }
 
-  .hero-img-container {
-    display: flex;
-    justify-content: space-between;
-    width: 100%;
+  header .img-cont.left img {
     position: absolute;
-    height: 14rem;
+    top: 50%;
+    right: 25%;
+    transform: translate(25%, -50%);
   }
 
-  .hero-img-container img.desktop {
-    display: block;
-    /* position: absolute; */
+  header .img-cont.right img {
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-25%, -50%);
+  }
+
+  header .hero {
+    align-self: center;
+    text-align: center;
   }
 
   footer .content {
@@ -394,7 +407,6 @@ footer .content .btn.dwn span {
     max-width: 100%;
     text-align: left;
     flex-direction: row;
-    /* grid-template-columns: repeat(3, 1fr); */
     gap: 2rem;
   }
 
@@ -410,17 +422,5 @@ footer .content .btn.dwn span {
 
   .footer-img-container {
     background-image: url('../assets/desktop/image-footer.jpg');
-  }
-}
-
-@media (min-width: 1220px) {
-  .hero-img-container {
-    height: 17rem;
-  }
-}
-
-@media (min-width: 1440px) {
-  .hero-img-container {
-    height: 20rem;
   }
 }

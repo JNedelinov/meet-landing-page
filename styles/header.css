@@ -1,0 +1,107 @@
+/* HEADER */
+
+header,
+.logo-container,
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-container {
+  padding: 3rem 5rem 0 5rem;
+}
+
+header,
+.hero {
+  flex-direction: column;
+}
+
+header {
+  padding: 4rem 2rem 2rem 2rem;
+  gap: 2.5rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+header .img-cont {
+  height: 10rem;
+}
+
+header .img-cont img {
+  max-height: 100%;
+}
+
+header .dsktp {
+  display: none;
+}
+
+header .hero {
+  max-width: 28rem;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1.5rem;
+  z-index: 999;
+}
+
+header .hero h1 {
+  color: var(--slate-900);
+  font-weight: 900;
+}
+
+.hero p {
+  color: var(--slate-600);
+}
+
+.btn-container {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 1rem 2.5rem;
+  border-radius: 1.8rem;
+  border: none;
+  color: white;
+  font-weight: 600;
+}
+
+.btn:hover {
+  cursor: pointer;
+}
+
+header .btn.dwn {
+  background-color: var(--cyan-600);
+}
+
+header .btn.dwn span {
+  color: var(--cyan-300);
+}
+
+header .btn.dwn:hover,
+header .btn.dwn:focus,
+header .btn.dwn:active {
+  background-color: var(--cyan-hover);
+}
+
+header .btn.abt,
+footer .btn.dwn {
+  background-color: var(--purple-600);
+}
+
+header .btn.abt:hover,
+header .btn.abt:focus,
+header .btn.abt:active,
+footer .btn.dwn:hover,
+footer .btn.dwn:focus,
+footer .btn.dwn:active {
+  background-color: var(--purple-hover);
+}

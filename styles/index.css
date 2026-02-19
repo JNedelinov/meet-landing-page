@@ -61,6 +61,7 @@
 body {
   min-height: 100vh;
   font-family: var(--font-family);
+  background-color: var(--white);
 }
 
 /* HEADER */
@@ -130,7 +131,7 @@ header .hero {
   padding: 1rem 2.5rem;
   border-radius: 1.8rem;
   border: none;
-  color: var(--white);
+  color: white;
   font-weight: 600;
 }
 

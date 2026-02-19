@@ -16,8 +16,6 @@ This is a solution to the [Meet landing page challenge on Frontend Mentor](https
     - [Useful resources](#useful-resources)
   - [Author](#author)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
-
 ## Overview
 
 ### The challenge
@@ -29,8 +27,8 @@ Users should be able to:
 
 ### Screenshot
 
-| Mobile         | Tablet          | Desktop        | Desktop 2
-| :------------- | :-------------- | :------------- | :------------- |
+| Mobile                                 | Tablet                                  | Desktop                                 | Desktop 2                                 |
+| :------------------------------------- | :-------------------------------------- | :-------------------------------------- | :---------------------------------------- |
 | <img src="./screenshots/mobile.png" /> | <img src="./screenshots/tablet.png"  /> | <img src="./screenshots/desktop.png" /> | <img src="./screenshots/desktop-2.png" /> |
 
 

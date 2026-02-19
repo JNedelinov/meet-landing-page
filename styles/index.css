@@ -115,6 +115,11 @@ header .hero {
   z-index: 999;
 }
 
+header .hero h1 {
+  color: var(--slate-900);
+  font-weight: 900;
+}
+
 .hero p {
   color: var(--slate-600);
 }
@@ -233,12 +238,12 @@ main .overview {
 main .overview .motto {
   text-transform: uppercase;
   color: var(--cyan-600);
-  font-weight: bold;
+  font-weight: 900;
 }
 
 main .overview h2 {
   color: var(--slate-900);
-  font-weight: bolder;
+  font-weight: 900;
 }
 
 main .description {
@@ -285,6 +290,10 @@ footer .content {
   color: white;
 
   z-index: 10;
+}
+
+footer .content h2 {
+  font-weight: 900;
 }
 
 footer .content .btn.dwn span {
@@ -369,6 +378,10 @@ footer .content .btn.dwn span {
     display: none;
   }
 
+  .logo-container {
+    padding: 5rem 5rem 0 5rem;
+  }
+
   header {
     padding: 4rem 5rem;
     display: grid;
@@ -405,7 +418,7 @@ footer .content .btn.dwn span {
 
   footer .content {
     padding: 7rem 5rem;
-    max-width: 100%;
+    max-width: 70rem;
     text-align: left;
     flex-direction: row;
     gap: 2rem;
